@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6efe7">
+<title>Seserahan Alan & Fitri</title>
+<style>
+:root{--bg:#f6efe7;--paper:#fffdf9;--ink:#463a32;--muted:#88796d;--gold:#b38b5d;--line:#e9ddcf;--sage:#71816b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:76vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;background:linear-gradient(#f6efe7dd,#f6efe7ee),radial-gradient(ellipse at top,#e7d4bd,#f8f2ea 65%);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#c9a77d88;font-size:46px}.hero:before{top:13%;left:12%}.hero:after{bottom:15%;right:13%}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(42px,8vw,76px);font-weight:400;line-height:1.08;margin:22px 0 12px}
+.amp{font-style:italic;color:var(--gold);font-size:.75em}
+.subtitle{font:13px/1.8 Arial,sans-serif;color:var(--muted);letter-spacing:1px}
+.flourish{color:var(--gold);font-size:24px;margin:22px}
+.wrap{max-width:1000px;margin:auto;padding:34px 18px 70px}
+.intro{text-align:center;max-width:650px;margin:0 auto 32px}
+.intro h2,.section-title{font-size:30px;font-weight:400;margin:0 0 12px}
+.intro p{font:14px/1.9 Arial,sans-serif;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:20px 12px;text-align:center}
+.stat small{display:block;font:10px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.stat strong{display:block;font-size:21px;font-weight:400;margin-top:9px}
+.section-title{text-align:center;margin:42px 0 20px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.cardhead{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:10px}
+.no{font:10px Arial,sans-serif;letter-spacing:2px;color:var(--gold)}
+h3{font-size:21px;font-weight:400;margin:5px 0 0}
+.qty{font:11px Arial,sans-serif;color:var(--muted);white-space:nowrap}
+.item{display:grid;grid-template-columns:20px 1fr auto;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed #eee6dc;font:13px Arial,sans-serif}
+.item:last-of-type{border:0}.item input{accent-color:var(--sage);width:16px;height:16px}.item input:checked+label{text-decoration:line-through;color:#a99e93}
+.price{color:var(--muted);white-space:nowrap;font-size:12px}
+.sub{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin-top:10px;font:13px Arial,sans-serif}.sub b{color:var(--sage)}
+.progress{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:18px;margin:22px 0}
+.prow{display:flex;justify-content:space-between;font:12px Arial,sans-serif;color:var(--muted)}
+.track{height:7px;background:#eee6dc;border-radius:20px;margin-top:12px;overflow:hidden}.fill{height:100%;width:0;background:var(--sage);transition:width .2s}
+.budget{background:#eee5d9;border-radius:17px;padding:23px;margin-top:28px}
+.budget h2{font-weight:400;font-size:25px;margin:0 0 12px}
+.brow{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #dfd3c5;font:13px Arial,sans-serif}
+.brow.total{border:0;font-size:16px;font-weight:bold;padding-top:14px}
+.smallnote{font:12px/1.7 Arial,sans-serif;color:var(--muted)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+button{border:1px solid var(--gold);background:var(--gold);color:white;padding:12px 18px;border-radius:30px;font:12px Arial,sans-serif;cursor:pointer}
+button.alt{background:transparent;color:var(--ink);border-color:#d7c8b7}
+.message{text-align:center;padding:46px 20px 20px}
+.message .quote{font-size:25px;line-height:1.5;font-style:italic;color:#78634e}
+.message p{font:12px Arial,sans-serif;color:var(--muted);letter-spacing:1px}
+footer{text-align:center;padding:28px 15px 40px;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:2px}
+@media(max-width:650px){.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.hero{min-height:65vh}.stat{padding:14px}.stat strong{font-size:19px}}
+@media print{body{background:white}.hero{min-height:auto;padding:30px}.actions{display:none}.card,.stat{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div>
+  <div class="eyebrow">Dengan penuh cinta dan harapan</div>
+  <h1>Alan <span class="amp">&</span> Fitri</h1>
+  <div class="flourish">✧ ❀ ✧</div>
+  <div class="subtitle">SESERAHAN PERNIKAHAN<br>ALAN BUDI KUSUMA &amp; FITRI NUR AZIZAH</div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="intro">
+  <h2>Menuju Hari Bahagia</h2>
+  <p>Setiap kotak menyimpan doa, perhatian, dan harapan kecil untuk perjalanan baru yang akan dimulai bersama. Berikut daftar seserahan yang disiapkan dengan konsep elegan, sederhana, dan penuh makna.</p>
+ </section>
+ <section class="stats">
+  <div class="stat"><small>Jumlah seserahan</small><strong>7 Kotak</strong></div>
+  <div class="stat"><small>Konsep</small><strong>Elegan &amp; Sederhana</strong></div>
+  <div class="stat"><small>Target anggaran</small><strong>Rp4.000.000</strong></div>
+ </section>
+ <div class="progress">
+  <div class="prow"><span>Checklist persiapan Alan &amp; Fitri</span><span id="progressText">0%</span></div>
+  <div class="track"><div class="fill" id="progressFill"></div></div>
+ </div>
+ <h2 class="section-title">Tujuh Kotak Seserahan</h2>
+ <section class="cards" id="cards"></section>
+ <section class="budget">
+  <h2>Rincian Anggaran</h2>
+  <div class="brow"><span>Total barang seserahan</span><b>Rp3.255.000</b></div>
+  <div class="brow"><span>Dekorasi 7 kotak</span><b>Rp500.000</b></div>
+  <div class="brow"><span>Dana cadangan</span><b>Rp245.000</b></div>
+  <div class="brow total"><span>Total rencana</span><b>Rp4.000.000</b></div>
+  <p class="smallnote">Harga merupakan estimasi dan dapat berubah sesuai merek, toko, serta lokasi pembelian. Checklist dapat digunakan untuk menandai barang yang sudah disiapkan.</p>
+  <div class="actions"><button onclick="window.print()">Cetak / Simpan PDF</button><button class="alt" onclick="resetList()">Reset checklist</button></div>
+ </section>
+ <section class="message">
+  <div class="flourish">❦</div>
+  <div class="quote">“Semoga setiap langkah yang dipersiapkan hari ini menjadi awal dari rumah yang penuh cinta, sabar, dan kebahagiaan.”</div>
+  <p>ALAN BUDI KUSUMA &amp; FITRI NUR AZIZAH</p>
+ </section>
+</main>
+<footer>DISEDIAKAN DENGAN SEPENUH HATI · ALAN &amp; FITRI</footer>
+<script>
+const data=[
+["Perlengkapan Ibadah",[["Mukena",200000],["Sajadah",75000],["Al-Qur'an",75000],["Tasbih",20000]]],
+["Skincare",[["Facial wash",60000],["Toner",80000],["Serum",120000],["Moisturizer",100000],["Sunscreen",80000]]],
+["Perlengkapan Makeup",[["Bedak",100000],["Lipstik",75000],["Blush on",75000],["Maskara",60000],["Makeup remover",50000]]],
+["Pakaian",[["Dress atau baju",300000],["Hijab",100000],["Piyama",150000]]],
+["Aksesori",[["Tas wanita",350000],["Dompet",150000],["Jam tangan",200000]]],
+["Perawatan Tubuh",[["Parfum",150000],["Body lotion",60000],["Body wash",50000],["Body scrub",50000],["Handuk",75000]]],
+["Makanan dan Buah",[["Buah-buahan",150000],["Cokelat",100000],["Kue tradisional",100000],["Kue kering",100000]]]
+];
+const money=n=>"Rp"+n.toLocaleString("id-ID");
+const container=document.getElementById("cards");
+data.forEach((box,i)=>{
+ const sum=box[1].reduce((s,x)=>s+x[1],0),card=document.createElement("article");card.className="card";
+ const head=document.createElement("div");head.className="cardhead";
+ head.innerHTML=`<div><div class="no">KOTAK ${String(i+1).padStart(2,"0")}</div><h3>${box[0]}</h3></div><div class="qty">${box[1].length} barang</div>`;card.appendChild(head);
+ box[1].forEach((item,j)=>{
+  const row=document.createElement("div");row.className="item";const id=`alanfitri-${i}-${j}`;
+  row.innerHTML=`<input type="checkbox" id="${id}" data-id="${id}"><label for="${id}">${item[0]}</label><span class="price">${money(item[1])}</span>`;card.appendChild(row);
+ });
+ const sub=document.createElement("div");sub.className="sub";sub.innerHTML=`<span>Subtotal</span><b>${money(sum)}</b>`;card.appendChild(sub);container.appendChild(card);
+});
+const checks=[...document.querySelectorAll('input[type=checkbox]')];
+function update(){
+ const done=checks.filter(c=>c.checked).length,pct=Math.round(done/checks.length*100);
+ document.getElementById("progressText").textContent=`${done} dari ${checks.length} barang · ${pct}%`;
+ document.getElementById("progressFill").style.width=pct+"%";
+ checks.forEach(c=>localStorage.setItem(c.dataset.id,c.checked?"1":"0"));
+}
+checks.forEach(c=>{c.checked=localStorage.getItem(c.dataset.id)==="1";c.addEventListener("change",update)});
+function resetList(){checks.forEach(c=>{c.checked=false;localStorage.removeItem(c.dataset.id)});update()}
+update();
+</script>
+</body>
+</html>
